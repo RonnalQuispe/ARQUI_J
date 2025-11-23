@@ -62,7 +62,8 @@ public class Activator implements BundleActivator {
     }
 
     private void logBundleStopped() {
-        System.out.println("[Consumer] BUNDLE ha sido detenido");
+        System.out.println("[Consumer] ");
+        System.out.println("BUNDLE ha sido detenido");
     }
 
     private void sleep() {
